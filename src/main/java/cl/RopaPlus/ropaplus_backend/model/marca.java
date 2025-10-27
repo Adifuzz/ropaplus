@@ -4,13 +4,13 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 
 @Entity
-public class marca {
+public class Marca {
     @Id
     private String idMarca;
     private String nombreMarca;
 
 
-    public marca() {
+    public Marca() {
         this.idMarca="";
         this.nombreMarca="";
     }
